@@ -2,6 +2,15 @@
 
 Uma aplicação web completa para gerenciamento de confeitaria com cálculo de custos, precificação inteligente e controle de receitas. Desenvolvida com React, TypeScript e Firebase.
 
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white&style=flat-square)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-100%25-3178C6?logo=typescript&logoColor=white&style=flat-square)](https://www.typescriptlang.org)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore-FFCA28?logo=firebase&logoColor=black&style=flat-square)](https://firebase.google.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-38BDF8?logo=tailwindcss&logoColor=white&style=flat-square)](https://tailwindcss.com)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square)](https://vitejs.dev)
+[![Vercel](https://img.shields.io/badge/Vercel-deployed-black?logo=vercel&logoColor=white&style=flat-square)](https://confeitaria-app-lime.vercel.app)
+[![PWA](https://img.shields.io/badge/PWA-ready-5A0FC8?logo=pwa&logoColor=white&style=flat-square)](#)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](./LICENSE)
+
 ## ✨ Características Principais
 
 ### 🎨 Interface e UX
